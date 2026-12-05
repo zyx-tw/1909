@@ -1,6 +1,7 @@
 import { cn } from "@/lib/utils"
 import { attributeRootLayoutRequest } from "@/lib/otel/layout"
-import { BottomCorners, LegalLinks, TopCorners } from "@/components/corners"
+import { BottomCorners, TopCorners } from "@/components/corners"
+import { LegalCorner } from "@/components/legal-corner"
 import "@/styles/globals.css"
 import { NextPageDecode } from "@/components/page-decode-next"
 import { fontVariables } from "@/lib/fonts"
@@ -33,7 +34,7 @@ export default async function RootLayout({
         <BottomCorners
           fade
           copyrightTip="zyx"
-          links={<LegalLinks labels={{ privacy: "隱私權", terms: "條款" }} />}
+          links={<LegalCorner />}
         />
       </body>
     </html>
