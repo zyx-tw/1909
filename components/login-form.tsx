@@ -21,7 +21,7 @@ export function LoginForm() {
       <h1 className="text-title font-medium">1909</h1>
       <Button disabled={isLoading} onClick={handleLogin}>
         {isLoading && <Spinner />}
-        {isLoading ? "Signing in…" : "Sign in with Google"}
+        Sign in
       </Button>
     </div>
   )
