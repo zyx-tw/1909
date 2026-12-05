@@ -29,7 +29,7 @@ export default async function RootLayout({
     >
       <body>
         <NextPageDecode />
-        <TopCorners fade />
+        <TopCorners fade trail={[{ label: "1909" }]} />
         {children}
         <BottomCorners fade copyrightTip="zyx" links={<LegalCorner />} />
       </body>
