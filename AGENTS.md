@@ -5,7 +5,7 @@ One Next.js app: A private shared-expense dashboard for three flatmates. Read [R
 ## Layout
 
 - `app/`: the pages and routes.
-- `components/`, `lib/`, `hooks/`, `styles/`, `fonts/`: the app's own code and the parts of the zyx.tw design system it uses, copied from ui.zyx.tw. Take new design-system parts from the registry (`bunx shadcn@latest add @zyx1121/<name>`).
+- `components/`, `lib/`, `hooks/`, `styles/`, `fonts/`: the app's own code and the parts of the zyx.tw design system it uses, copied from ui.zyx.tw. Take new design-system parts from the registry (`bunx shadcn@latest add @zyx/<name>`).
 - `lib/otel/`: traces and logs to Sensorium.
 
 ## Rules
