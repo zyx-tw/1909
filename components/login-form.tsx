@@ -19,9 +19,9 @@ export function LoginForm() {
   return (
     <div className="flex flex-col items-center gap-4">
       <h1 className="text-title font-medium">1909</h1>
-      <Button variant="outline" disabled={isLoading} onClick={handleLogin}>
+      <Button disabled={isLoading} onClick={handleLogin}>
         {isLoading && <Spinner />}
-        {isLoading ? "登入中..." : "Sign in with Google"}
+        Sign in
       </Button>
     </div>
   )
