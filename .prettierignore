@@ -6,3 +6,6 @@ coverage/
 pnpm-lock.yaml
 .pnpm-store/
 next-env.d.ts
+# Release Please writes these; its JSON is compact.
+.release-please-manifest.json
+CHANGELOG.md
