@@ -1,6 +1,6 @@
 {
   "name": "1909",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "type": "module",
   "private": true,
   "description": "1909: a shared-expense dashboard for three flatmates.",
