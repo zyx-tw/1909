@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.2](https://github.com/zyx-tw/1909/compare/v0.0.1...v0.0.2) (2026-12-19)
+
+
+### Bug fixes
+
+* **corners:** keep the top corners fixed over a solid band on pages that scroll ([#17](https://github.com/zyx-tw/1909/issues/17)) ([ac148f0](https://github.com/zyx-tw/1909/commit/ac148f0e1a4882ca1e0ddfdbeaa5134536bad500))
+* **corners:** scroll the corners away instead of a fixed edge fade ([#15](https://github.com/zyx-tw/1909/issues/15)) ([538351e](https://github.com/zyx-tw/1909/commit/538351ea3cec00304ba5ea90ae22f2e0da2d0197))
+
 ## [0.0.1](https://github.com/zyx-tw/1909/compare/v0.0.1...v0.0.1) (2026-12-10)
 
 
