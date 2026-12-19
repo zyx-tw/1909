@@ -27,11 +27,13 @@ export default async function RootLayout({
       lang="zh-TW"
       className={cn("antialiased", fontVariables, "font-sans")}
     >
-      <body>
+      {/* Nothing fixed sits over the page: the top corners scroll away and
+          the bottom ones are its last line. */}
+      <body className="flex min-h-dvh flex-col">
         <NextPageDecode />
-        <TopCorners fade trail={[{ label: "1909" }]} />
+        <TopCorners scrolls trail={[{ label: "1909" }]} />
         {children}
-        <BottomCorners fade copyrightTip="zyx" links={<LegalCorner />} />
+        <BottomCorners scrolls copyrightTip="zyx" links={<LegalCorner />} />
       </body>
     </html>
   )

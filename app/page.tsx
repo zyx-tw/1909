@@ -32,7 +32,7 @@ export default async function Page() {
   const debts = calculateDebts(unsettled, members)
 
   return (
-    <div className="mx-auto flex min-h-svh max-w-2xl flex-col gap-6 px-6 pt-20 pb-25">
+    <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-6 pt-20 pb-25">
       <Corner at="top-right">
         <ExpenseForm />
         <UserNav name={currentMember.name} />

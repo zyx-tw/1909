@@ -12,7 +12,7 @@ export default function NotFound() {
       className={cn(
         column,
         page,
-        "flex min-h-dvh flex-col justify-center",
+        "flex flex-1 flex-col justify-center",
         enterRow(1)
       )}
     >
