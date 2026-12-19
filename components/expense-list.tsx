@@ -2,6 +2,7 @@
 
 import { Badge } from "@/components/ui/badge"
 
+import { EmptyState } from "@/components/empty-state"
 import { useExpenseDetail } from "@/hooks/use-expense-detail"
 import { ExpenseDetail } from "@/components/expense-detail"
 import type { Expense } from "@/lib/types"
@@ -26,9 +27,7 @@ export function ExpenseList({
   } = useExpenseDetail(currentMemberId)
 
   if (expenses.length === 0) {
-    return (
-      <p className="text-center text-body text-muted-foreground">尚無紀錄</p>
-    )
+    return <EmptyState text="尚無紀錄" />
   }
 
   return (
