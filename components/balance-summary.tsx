@@ -1,3 +1,4 @@
+import { Stat, StatList } from "@/components/ui/stat"
 import type { Debt } from "@/lib/types"
 
 // Page layer: one row per debt, separated by hairlines, no card around them.
@@ -7,22 +8,24 @@ export function BalanceSummary({ debts }: { debts: Debt[] }) {
   }
 
   return (
-    <ul className="flex flex-col">
+    <StatList>
       {debts.map((debt, i) => (
-        <li
+        <Stat
           key={i}
-          className="flex items-center justify-between border-b py-3 first:border-t"
-        >
-          <span>
-            <span className="font-medium">{debt.from}</span>
-            {" 欠 "}
-            <span className="font-medium">{debt.to}</span>
-          </span>
-          <span className="font-medium tabular-nums">
-            ${debt.amount.toLocaleString()}
-          </span>
-        </li>
+          // Hairlines above the first row and below the last, as before.
+          className="first:border-t last:border-b"
+          label={
+            <span>
+              <span className="font-medium">{debt.from}</span>
+              {" 欠 "}
+              <span className="font-medium">{debt.to}</span>
+            </span>
+          }
+          value={
+            <span className="font-medium">${debt.amount.toLocaleString()}</span>
+          }
+        />
       ))}
-    </ul>
+    </StatList>
   )
 }
