@@ -22,9 +22,7 @@ export function BalanceSummary({ debts }: { debts: Debt[] }) {
             </span>
           }
           value={
-            <span className="font-medium">
-              ${debt.amount.toLocaleString()}
-            </span>
+            <span className="font-medium">${debt.amount.toLocaleString()}</span>
           }
         />
       ))}
