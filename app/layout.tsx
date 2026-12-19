@@ -27,8 +27,8 @@ export default async function RootLayout({
       lang="zh-TW"
       className={cn("antialiased", fontVariables, "font-sans")}
     >
-      {/* Nothing fixed sits over the page: the top corners scroll away and
-          the bottom ones are its last line. */}
+      {/* The top corners stay fixed over a solid band; the bottom ones are
+          the page's last line. */}
       <body className="flex min-h-dvh flex-col">
         <NextPageDecode />
         <TopCorners scrolls trail={[{ label: "1909" }]} />
