@@ -1,17 +1,20 @@
 import { cn } from "@/lib/utils"
 import { attributeRootLayoutRequest } from "@/lib/otel/layout"
-import { BottomCorners, TopCorners } from "@/components/corners"
+import { SiteBottom, SiteTop } from "@/components/site-corners"
 import { LegalCorner } from "@/components/legal-corner"
 import "@/styles/globals.css"
 import { NextPageDecode } from "@/components/page-decode-next"
 import { fontVariables } from "@/lib/fonts"
 
 export const metadata = {
-  title: "1909",
+  title: { default: "1909", template: "%s | 1909" },
   description: "三個室友的共同支出",
   // A private app for three flatmates: keep every page out of search results.
   robots: { index: false, follow: false },
 }
+
+// Safari tints its bars from theme-color: the page's background.
+export const viewport = { themeColor: "#fdfdfc" }
 
 export default async function RootLayout({
   children,
@@ -27,13 +30,13 @@ export default async function RootLayout({
       lang="zh-TW"
       className={cn("antialiased", fontVariables, "font-sans")}
     >
-      {/* The top corners stay fixed over a solid band; the bottom ones are
-          the page's last line. */}
+      {/* The frame: clear fixed corners on a wide screen; on a phone the top
+          ones sit on a solid band and the bottom ones close the page. */}
       <body className="flex min-h-dvh flex-col">
         <NextPageDecode />
-        <TopCorners scrolls trail={[{ label: "1909" }]} />
+        <SiteTop />
         {children}
-        <BottomCorners scrolls copyrightTip="zyx" links={<LegalCorner />} />
+        <SiteBottom links={<LegalCorner />} />
       </body>
     </html>
   )
