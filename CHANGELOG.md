@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.0](https://github.com/zyx-tw/1909/compare/v0.0.1...v0.1.0) (2026-12-21)
+
+
+### Features
+
+* **layout:** the zyx.tw frame standard from ui.zyx.tw ([#22](https://github.com/zyx-tw/1909/issues/22)) ([2fb6aa7](https://github.com/zyx-tw/1909/commit/2fb6aa7c5166279ba1da01ffa1cbaf69e9a77644))
+
+
+### Bug fixes
+
+* **corners:** keep the top corners fixed over a solid band on pages that scroll ([#17](https://github.com/zyx-tw/1909/issues/17)) ([ac148f0](https://github.com/zyx-tw/1909/commit/ac148f0e1a4882ca1e0ddfdbeaa5134536bad500))
+* **corners:** scroll the corners away instead of a fixed edge fade ([#15](https://github.com/zyx-tw/1909/issues/15)) ([538351e](https://github.com/zyx-tw/1909/commit/538351ea3cec00304ba5ea90ae22f2e0da2d0197))
+* **deps:** upgrade next to 16.5.3 ([#21](https://github.com/zyx-tw/1909/issues/21)) ([ce26e6f](https://github.com/zyx-tw/1909/commit/ce26e6fc99799980a54e9ee6104b8710d0d43c17))
+* **otel:** stop marking expected auth refusals as span errors ([#23](https://github.com/zyx-tw/1909/issues/23)) ([7ef6b7c](https://github.com/zyx-tw/1909/commit/7ef6b7c79bdc3ca8f15b883541aa306a1992e54d))
+
 ## [0.0.1](https://github.com/zyx-tw/1909/compare/v0.0.1...v0.0.1) (2026-12-10)
 
 
